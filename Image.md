@@ -1,1 +1,0 @@
-![](https://cdn.thingiverse.com/assets/cd/6f/29/e4/17/Gantry.JPG)
