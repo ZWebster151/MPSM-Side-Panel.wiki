@@ -19,3 +19,6 @@ rod: https://www.amazon.com/gp/product/B00JR5G3VY/ref=oh_aui_detailpage_o00_s00?
 bearings: https://www.amazon.com/gp/product/B00NQ36MBY/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
 
 M3 bolt kit: https://www.amazon.com/gp/product/B072N2MLZH/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1
+
+
+![](https://cdn.thingiverse.com/assets/cd/6f/29/e4/17/Gantry.JPG)
